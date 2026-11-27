@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://t.me/ParamonovMO"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="mailto:paramonov.maxim@vk.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/ParamonovMO"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/ParamonovMO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
@@ -24,12 +24,11 @@
 - 🔍 В активном поиске позиции **QA Engineer / AQA Engineer (Python)**
 - 💼 С 2024 года тестирую веб-приложения в сфере **энергосбыта и ЖКХ**: ручное тестирование + автоматизация тест-кейсов
 - ⚙️ Пишу UI-автотесты на **Python + Playwright/Selenium** (pytest, Allure), тестирую **REST API** на **requests**
+- 🛠 Делаю **собственные инструменты для QA**: расширения браузера для сбора баг-репортов и работы с локаторами
 - 🎓 Выпускник **Яндекс Практикума**: «Инженер по тестированию» и «Автоматизатор тестирования на Python»
 - 🌱 Сейчас углубляюсь в CI/CD и современные инструменты автоматизации
 
 ---
-
-### 🚀 Мои проекты
 
 ### 🚀 Мои проекты
 
@@ -87,14 +86,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🧪 pytest_user_and_user_service</h4>
+      <h4 align="center">🎯 selector-picker</h4>
       <p align="center">
-        Юнит-тесты собственной бизнес-логики на <b>pytest</b>: фикстуры, параметризация, тестирование исключений, покрытие pytest-cov, Allure-отчёт.
+        Второй собственный инструмент: расширение для тестировщиков — <b>клик по элементу показывает все локаторы</b>: CSS, XPath, id, data-testid, по тексту. Проверка уникальности селектора в реальном DOM, копирование в один клик.<br>
+        <i>Локаторы, которые видит автотест — на странице, где их пишешь.</i>
       </p>
       <p align="center">
-        <a href="https://github.com/ParamonovMO/pytest_user_and_user_service"><img src="https://img.shields.io/badge/репозиторий-открыть-blue?style=flat-square&logo=github" alt="repo"/></a>
+        <a href="https://github.com/ParamonovMO/selector-picker"><img src="https://img.shields.io/badge/репозиторий-открыть-blue?style=flat-square&logo=github" alt="repo"/></a>
       </p>
-      <p align="center"><code>Python</code> <code>pytest</code> <code>pytest-cov</code> <code>Allure</code></p>
+      <p align="center"><code>JavaScript</code> <code>MV3</code> <code>XPath</code> <code>CSS Selectors</code></p>
     </td>
     <td width="50%" valign="top">
       <h4 align="center">🍔 stellarburgers-tests</h4>
@@ -112,7 +112,6 @@
 </table>
 
 <sub>📐 Портфолио построено по пирамиде тестирования: <b>unit → API → UI/e2e</b>. Stellar Burgers покрыт дважды на двух фреймворках — сравнение в README парных репозиториев.</sub>
-
 
 ---
 
