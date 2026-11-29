@@ -46,6 +46,19 @@
       <p align="center"><code>JavaScript</code> <code>MV3</code> <code>FastAPI</code> <code>Python</code></p>
     </td>
     <td width="50%" valign="top">
+      <h4 align="center">🎬 Test-case-recorder</h4>
+      <p align="center">
+        Собственный инструмент: <b>запись действий пользователя в браузере</b> и автоматическая генерация тест-кейсов. Фиксирует клики, ввод и переходы — на выходе готовый сценарий для ручного прогона или заготовка под автотест.<br>
+        <i>Инструмент для QA, которым пользуюсь сам.</i>
+      </p>
+      <p align="center">
+        <a href="https://github.com/ParamonovMO/Test-case-recorder"><img src="https://img.shields.io/badge/репозиторий-открыть-blue?style=flat-square&logo=github" alt="repo"/></a>
+      </p>
+      <p align="center"><code>Python</code> <code>Playwright</code> <code>QA</code> <code>Test Cases</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4 align="center">🍔 stellarburgers-tests-playwright</h4>
       <p align="center">
         UI-автотесты Stellar Burgers на <b>Playwright + pytest</b>: Page Object, проверка консольных ошибок браузера, Allure-отчёт на GitHub Pages.<br>
@@ -57,8 +70,6 @@
       </p>
       <p align="center"><code>Python</code> <code>Playwright</code> <code>pytest</code> <code>Allure</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4 align="center">🔌 api-testing-framework</h4>
       <p align="center">
@@ -71,6 +82,8 @@
       </p>
       <p align="center"><code>Python</code> <code>requests</code> <code>pytest</code> <code>jsonschema</code> <code>Allure</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4 align="center">🖥️ qa-playwright-framework</h4>
       <p align="center">
@@ -83,8 +96,6 @@
       </p>
       <p align="center"><code>Python</code> <code>Playwright</code> <code>pytest</code> <code>Allure</code> <code>GitHub Actions</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4 align="center">🎯 selector-picker</h4>
       <p align="center">
@@ -96,22 +107,10 @@
       </p>
       <p align="center"><code>JavaScript</code> <code>MV3</code> <code>XPath</code> <code>CSS Selectors</code></p>
     </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🍔 stellarburgers-tests</h4>
-      <p align="center">
-        Парный проект: <b>тот же стенд Stellar Burgers на Selenium</b> — один и тот же набор сценариев, чтобы наглядно сравнить Selenium и Playwright: автоожидания, локаторы, работа с консолью.<br>
-        Стенд: stellarburgers.education-services.ru
-      </p>
-      <p align="center">
-        <a href="https://github.com/ParamonovMO/stellarburgers-tests"><img src="https://img.shields.io/badge/репозиторий-открыть-blue?style=flat-square&logo=github" alt="repo"/></a>
-        <a href="https://paramonovmo.github.io/stellarburgers-tests/"><img src="https://img.shields.io/badge/Allure-отчёт-000000?style=flat-square&logo=allure&logoColor=white" alt="allure"/></a>
-      </p>
-      <p align="center"><code>Python</code> <code>Selenium</code> <code>pytest</code> <code>Allure</code></p>
-    </td>
   </tr>
 </table>
 
-<sub>📐 Портфолио построено по пирамиде тестирования: <b>unit → API → UI/e2e</b>. Stellar Burgers покрыт дважды на двух фреймворках — сравнение в README парных репозиториев.</sub>
+<sub>📐 Портфолио построено по пирамиде тестирования: <b>unit → API → UI/e2e</b>. Плюс собственные инструменты для QA: баг-репорты, локаторы, запись тест-кейсов.</sub>
 
 ---
 
