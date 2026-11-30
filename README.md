@@ -1,5 +1,7 @@
+<!-- ============ HEADER ============ -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,4&height=220&section=header&text=QA%20Engineer%20%7C%20Python%20AQA&fontSize=32&fontAlignY=50&fontColor=26A5E4&width=100%25" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,4&height=110&section=header&text=QA%20Engineer%20%7C%20Python%20AQA&fontSize=32&fontAlignY=50&fontColor=26A5E4&width=100%25" alt="header"/>
 </div>
 
 <!-- ============ OPEN TO WORK + CONTACTS ============ -->
