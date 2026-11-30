@@ -1,16 +1,6 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,4&height=220&section=header&text=Максим%20Парамонов&fontSize=50&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=QA%20Engineer%20%7C%20Python%20AQA&descSize=18&descAlignY=55" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,4&height=220&section=header&text=QA%20Engineer%20%7C%20Python%20AQA&fontSize=32&fontAlignY=50&fontColor=26A5E4&width=100%25" alt="header"/>
 </div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=26A5E4&center=true&vCenter=true&width=650&lines=QA+Engineer+%7C+Python+AQA;UI-%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D0%B5%D1%81%D1%82%D1%8B+%7C+Playwright+%2B+pytest;REST+API+%7C+requests+%2B+jsonschema;%D0%A1%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B+%D0%B4%D0%BB%D1%8F+QA" alt="Typing SVG"/>
-</div>
-
-<h1 align="center">
-  👋 Привет!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="wave"/>
-</h1>
 
 <!-- ============ OPEN TO WORK + CONTACTS ============ -->
 <p align="center">
