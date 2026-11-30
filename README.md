@@ -168,12 +168,12 @@
 <h2 id="stats">📊 GitHub-статистика</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ParamonovMO&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParamonovMO&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ParamonovMO&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParamonovMO&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ParamonovMO&theme=radical&hide_border=true" height="165" alt="Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=ParamonovMO&theme=github_dark&hide_border=true" height="165" alt="Streak"/>
 </p>
 
 <p align="center">
@@ -181,7 +181,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ParamonovMO&theme=radical&no-frame=true&column=7&margin-w=8" alt="Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ParamonovMO&theme=github_dark&no-frame=true&column=7&margin-w=8" alt="Trophies"/>
 </p>
 
 <!-- Snake: требует GitHub Action (см. инструкцию ниже) -->
