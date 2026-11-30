@@ -14,7 +14,7 @@
 
 <!-- ============ OPEN TO WORK + CONTACTS ============ -->
 <p align="center">
-  <a href="https://t.me/ParamonovMO">
+  <a href="https://github.com/ParamonovMO">
     <img src="https://img.shields.io/badge/Open_to_work-QA_%2F_AQA_Engineer-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to work"/>
   </a>
 </p>
