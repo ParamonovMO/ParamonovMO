@@ -176,14 +176,6 @@
   <img src="https://streak-stats.demolab.com/?user=ParamonovMO&theme=github_dark&hide_border=true" height="165" alt="Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParamonovMO&theme=react-dark&hide_border=true&area=true" alt="Activity graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ParamonovMO&theme=github_dark&no-frame=true&column=7&margin-w=8" alt="Trophies"/>
-</p>
-
 <!-- Snake: требует GitHub Action (см. инструкцию ниже) -->
 <p align="center">
   <picture>
