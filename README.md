@@ -27,3 +27,10 @@
 - **Инструменты** · JavaScript, Chrome Extension Manifest V3, FastAPI, Docker.
 
 Яндекс Практикум · «Инженер по тестированию» и «Автоматизатор тестирования на Python».
+
+## Активность на GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ParamonovMO/ParamonovMO/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Анимированная змейка на графике активности GitHub" src="https://raw.githubusercontent.com/ParamonovMO/ParamonovMO/output/github-contribution-grid-snake.svg">
+</picture>
