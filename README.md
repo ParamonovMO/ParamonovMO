@@ -9,7 +9,7 @@
 | Проект | Что можно посмотреть |
 | --- | --- |
 | [SauceDemo · UI-автотесты](https://github.com/ParamonovMO/qa-playwright-framework) | Page Object, изоляция браузерных сессий, проверки авторизации и сквозной сценарий покупки. Скриншоты падений в Allure. |
-| [SauceDemo · исследовательское тестирование](https://github.com/ParamonovMO/qa-playwright-framework/blob/main/docs/bug-hunt-saucedemo.md) | Риск-зоны каталога и корзины, шаги воспроизведения, оценки severity и priority. |
+| [SauceDemo · исследовательское тестирование](https://github.com/ParamonovMO/qa-playwright-framework/blob/main/docs/bug-hunt-saucedemo.md#bug-003-пустая-корзина-открывает-оформление) | Проверка пустой корзины. Два воспроизведения, скриншоты до и после перехода, обоснование тестовой гипотезы. |
 | [JSONPlaceholder · API-автотесты](https://github.com/ParamonovMO/api-testing-framework) | Параметризация, негативные сценарии, проверки HTTP-кодов и структуры ответов по JSON Schema. |
 | [QA Toolkit](https://github.com/ParamonovMO/qatoolkit) | Одно расширение для сбора баг-репортов, записи браузерных сценариев и подбора локаторов. |
 
